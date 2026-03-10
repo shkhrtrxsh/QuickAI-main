@@ -10,7 +10,16 @@ const app = express();
 
 await connectCloudinary();
 
-app.use(cors());
+app.use(cors({
+  origin: [
+    "https://quickai-8hdbsc6vy-shkhrtrxshs-projects.vercel.app",
+    "https://quickai-shkhrtrxshs-projects.vercel.app",
+    "https://quickai.vercel.app",
+    "http://localhost:5173",
+    "http://localhost:5174",
+  ],
+  credentials: true,
+}));
 app.use(express.json());
 app.use(clerkMiddleware({
   publishableKey: process.env.CLERK_PUBLISHABLE_KEY,
