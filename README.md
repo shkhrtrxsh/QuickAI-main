@@ -4,7 +4,7 @@
 
 AI-Powered Content Generation at Your Fingertips
 
-![Last Commit](https://img.shields.io/github/last-commit/elyse502/QuickAI?style=flat-square) 
+![Last Commit](https://img.shields.io/badge/last%20commit-10%20March-success?style=flat-square) 
 ![Languages](https://img.shields.io/github/languages/top/elyse502/QuickAI?style=flat-square&color=blue)
 ![License](https://img.shields.io/badge/license-ISC-blue?style=flat-square)
 ![Version](https://img.shields.io/badge/version-1.0.0-success?style=flat-square)
